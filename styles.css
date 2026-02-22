@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    /* outline: 2px solid red; */
+    color: #44344F;
+}
+
+body{
+    background-color: #BBBDF6;
+}
+
+h1{
+    font-size: 3rem;
+    margin: 2rem 0 1rem 0;
+}
+
+h1, h1 + p{
+    text-align: center;
+}
+
+.disclaimer span{
+    font-size: 1.3rem;
+    font-weight: 900;
+}
+
+.profileBox{
+    padding: 4rem 0;
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.profileCards{
+    border-radius: 20px;
+    padding: 1rem;
+    width: 30%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    border: 1px solid rgb(219, 209, 209);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.profileCards:hover{
+    transform: scale(1.05);
+    background-color: rgba(211, 252, 213, 0.3);
+}
+
+.profilePics{
+    width: 100%;
+    height: 350px;
+    margin: auto;
+    border-radius: 20px;
+}
+
+.logo{
+    width: 20px;
+    height: 20px;
+    margin-right: 0.3rem;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 540px) {
+    .profileCards{
+        width: 45%;
+    }
+}
+
+@media screen and (max-width: 430px) {
+    .profileCards{
+        width: 85%;
+    }
+}
