@@ -3,20 +3,20 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="styles.css">
-    <!-- #GDGoCBowenChallenge Day 5: Profile Card Layout -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- #GDGoCBowenChallenge Day 6: Profile Card Layout -->
     <title>Profile card Layout</title>
   </head>
-  <body>
+  <body class="bg-green-300 text-green-900">
     <main>
-      <h1>Today's Spotlight:</h1>
-      <p class="disclaimer">
-        <span>Disclaimer:</span>All names and descriptions were randomly generated
+      <h1 class="text-4xl font-bold text-center mt-10 mb-5 md:text-5xl">Today's Spotlight:</h1>
+      <p class="text-center text-base mb-15">
+        <span class="font-bold">Disclaimer:</span>All names and descriptions were randomly generated
       </p>
-      <section class="profileBox">
-        <section class="profileCards">
-          <img src="images/Justin_Haskins.avif" alt="Justin Doe Haskins" class="profilePics"/>
-          <h2>Justin D. Haskins</h2>
+      <section class="flex flex-col gap-6 md:grid md:grid-cols-3 md:gap-3 p-2 mb-30">
+        <section class="p-3 flex flex-col rounded overflow-hidden border-2 border-green-400 gap-3 hover:bg-green-400 md:hover:scale-101">
+          <img src="images/Justin_Haskins.avif" alt="Justin Doe Haskins" class="w-full h-100"/>
+          <h2 class="text-2xl font-bold">Justin D. Haskins</h2>
           <p>
             Justin Doe Haskins is a world class photographer with
             <time datetime="P5Y">5+ years</time> of experience who possesses an
@@ -25,16 +25,15 @@
             photographs. His works have inspired many renowned artists to create
             artistic pieces are now invaluable pieces.
           </p>
-          <p class="socials">
-            Connect with him on 
-            <img src="images/lightMode-facebook-logo.png" alt="facebook logo" class="logo">
-            <img src="images/lightMode-instagram-logo.png" alt="instagram logo" class="logo">
-            <img src="images/lightMode-twitter-logo.png" alt="twitter logo" class="logo">: @JDH_piks
+          <p class="font-bold">
+            Connect with him on twitter
+            <img src="images/lightMode-twitter-logo.png" alt="twitter logo" class="inline w-6"/>: @JDH_piks
           </p>
+          <button class="bg-green-800 text-green-100 w-[30%] self-center rounded md:w-[80%] p-2">Connect</button>
         </section>
-        <section class="profileCards">
-          <img src="images/Nicole_Carvalho.avif" alt="Nicole Martins Carvalho" class="profilePics"/>
-          <h2>Nicole M. Carvalho</h2>
+        <section class="p-3 flex flex-col rounded overflow-hidden border-2 border-green-400 gap-3 hover:bg-green-400 md:hover:scale-101">
+          <img src="images/Nicole_Carvalho.avif" alt="Nicole Martins Carvalho" class="w-full h-100"/>
+          <h2 class="text-2xl font-bold">Nicole M. Carvalho</h2>
           <p>
             Nicole Martins Carvalho is a dedicated human rights acitivist, she
             was born in france and currently resides in germany.She's the
@@ -42,16 +41,15 @@
             providing equal opportunities to the less privileged through
             business empowerments, skills acquisition programs and many more.
           </p>
-          <p class="socials">
-            Connect with her on 
-            <img src="images/lightMode-facebook-logo.png" alt="facebook logo" class="logo">
-            <img src="images/lightMode-instagram-logo.png" alt="instagram logo" class="logo">
-            <img src="images/lightMode-twitter-logo.png" alt="twitter logo" class="logo">: @Equality
+          <p class="font-bold">
+            Connect with her on twitter
+            <img src="images/lightMode-twitter-logo.png" alt="twitter logo" class="inline w-6">: @Equality
           </p>
+          <button class="bg-green-800 text-green-100 w-[30%] self-center rounded md:w-[80%] p-2">Connect</button>
         </section>
-        <section class="profileCards">
-          <img src="images/Lowell_Arnoux.avif" alt="Lowell Arnoux Durepos" class="profilePics"/>
-          <h2>Lowell A. Durepos</h2>
+        <section class="p-3 flex flex-col rounded overflow-hidden border-2 border-green-400 gap-3 hover:bg-green-400 md:hover:scale-101">
+          <img src="images/Lowell_Arnoux.avif" alt="Lowell Arnoux Durepos" class="w-full h-100"/>
+          <h2 class="text-2xl font-bold">Lowell A. Durepos</h2>
           <p>
             Lowell Arnoux Durepos is skilled writer and storyteller who
             possesses core writing skills, cognitive & creative skills,
@@ -60,12 +58,11 @@
             imagination of readers has earned him so many notable awards and
             recognitions across many countries
           </p>
-          <p class="socials">
-            Connect with him on 
-            <img src="images/lightMode-facebook-logo.png" alt="facebook logo" class="logo">
-            <img src="images/lightMode-instagram-logo.png" alt="instagram logo" class="logo">
-            <img src="images/lightMode-twitter-logo.png" alt="twitter logo" class="logo">: @LAD_storyTime
+          <p class="font-bold">
+            Connect with him on twitter
+            <img src="images/lightMode-twitter-logo.png" alt="twitter logo" class="inline w-6">: @LAD_storyTime
           </p>
+          <button class="bg-green-800 text-green-100 w-[30%] self-center rounded md:w-[80%] p-2">Connect</button>
         </section>
       </section>
     </main>
